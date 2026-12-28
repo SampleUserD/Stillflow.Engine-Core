@@ -1,5 +1,5 @@
 {
-  "name": "@stillflow/engine",
+  "name": "@stillflow/core",
   "version": "0.1.0",
   "description": "Transactional reactive state kernel, view compiler, and bidirectional binding engine for Stillflow",
   "type": "module",
