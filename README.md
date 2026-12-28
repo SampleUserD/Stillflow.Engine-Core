@@ -20,7 +20,7 @@ It manages deterministic state commits via double-buffered transactions (`Kernel
 ## Installation
 
 ```bash
-npm install @stillflow/engine
+npm install @stillflow/core
 ```
 
 ## Quick Start
