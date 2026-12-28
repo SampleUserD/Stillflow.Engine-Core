@@ -25,7 +25,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com"
+    "url": "git+https://github.com/SampleUserD/Stillflow.Engine-Core"
   },
   "keywords": [
     "stillflow",
