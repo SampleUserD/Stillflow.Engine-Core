@@ -1,6 +1,6 @@
-# @stillflow/engine
+# @stillflow/core
 
-**@stillflow/engine** is the zero-dependency transactional reactive state kernel and view-binding runtime for **Stillflow**.
+**@stillflow/core** is the zero-dependency transactional reactive state kernel and view-binding runtime for **Stillflow**.
 It manages deterministic state commits via double-buffered transactions (`Kernel` & `Buffer`), compiles declarative view schemas (`ref`, `backref`, `local`, `link`, `is`), and synchronizes state changes with instantiated views in a single atomic pass.
 
 ## Features
